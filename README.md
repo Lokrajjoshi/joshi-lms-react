@@ -1,5 +1,7 @@
 # Joshi LMS
 
+[![Quality Gate](https://github.com/Lokrajjoshi/joshi-lms-react/actions/workflows/quality-gate.yml/badge.svg)](https://github.com/Lokrajjoshi/joshi-lms-react/actions/workflows/quality-gate.yml)
+
 A responsive Learning Management System built with React, Vite, Express and MongoDB.
 
 > **Engineering signal:** a full-stack student workflow that connects searchable learning content, validated registration, CRUD APIs, and responsive delivery in one practical system.
