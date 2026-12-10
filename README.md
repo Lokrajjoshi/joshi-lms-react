@@ -60,6 +60,18 @@ APIs: `http://localhost:5000/api/students` and `http://localhost:5000/api/articl
 
 Copy `.env.example` to `.env` before starting the MongoDB API.
 
+## Accessibility and API release checklist
+
+Before presenting a release, verify:
+
+- Navigate the course search, details dialog, enquiry form and registration flow with the keyboard.
+- Confirm form labels, validation messages and error states remain understandable without colour alone.
+- Run the API smoke checks with valid and invalid payloads, including missing required student fields.
+- Verify a successful create can be read back, updated and deleted through the same student resource.
+- Keep student examples synthetic and do not commit real names, photographs, credentials or database exports.
+
+This checklist keeps the full-stack workflow reviewable across the React client, Express API and MongoDB persistence layer.
+
 ## Links
 
 - [Live site](https://joshi-lms-react.vercel.app)
